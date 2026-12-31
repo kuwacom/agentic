@@ -19,6 +19,7 @@ AI エージェントが複数のタスクを並行して進める開発で、�
 │       └── log.md              出来事の時系列
 ├── skills/
 │   ├── fastsh/                 fastsh MCP の使い分け
+│   ├── japanese-writing/       専門用語の直訳や不自然な日本語を防ぐ
 │   ├── rtk/                    rtk の対応コマンド
 │   ├── ui-quality/             AI がやりがちな UI の失敗を防ぐ確認事項
 │   └── vision-inspection/      WebUI と 3D の見た目を精査する skill、単独でも利用可
