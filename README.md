@@ -20,6 +20,7 @@ AI エージェントが複数のタスクを並行して進める開発で、�
 ├── skills/
 │   ├── fastsh/                 fastsh MCP の使い分け
 │   ├── rtk/                    rtk の対応コマンド
+│   ├── ui-quality/             AI がやりがちな UI の失敗を防ぐ確認事項
 │   └── vision-inspection/      WebUI と 3D の見た目を精査する skill、単独でも利用可
 ├── SETUP.md                    導入と移行の手順
 └── .gitignore.example          除外設定の例
