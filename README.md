@@ -15,7 +15,8 @@ AI エージェントが複数のタスクを並行して進める開発で、�
 │       ├── user-feedback.md    ユーザー発言の原簿
 │       ├── user-decisions.md   人間の判断が要る問い
 │       ├── preferences.md      ユーザーの好み
-│       └── decisions.md        設計判断の理由
+│       ├── decisions.md        設計判断の理由
+│       └── log.md              出来事の時系列
 ├── skills/
 │   └── vision-inspection/      WebUI と 3D の見た目を精査する skill、単独でも利用可
 ├── SETUP.md                    導入と移行の手順
